@@ -9,6 +9,7 @@ LINE = (
 
 
 def main() -> None:
+    assert 1 <= len(LINE) <= 200, f"review must be 1-200 chars, got {len(LINE)}"
     out = Path("/output/entry.txt")
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(LINE + "\n", encoding="utf-8")
